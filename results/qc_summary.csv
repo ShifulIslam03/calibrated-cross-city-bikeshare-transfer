@@ -1,0 +1,11 @@
+city,month,files,rows_raw,rows_duplicate_ride_id,rows_in_month,pct_trips_with_station_id,n_stations,station_hour_rows,hours_with_trips,hours_in_month,seconds,weather_hours_expected,weather_hours_missing_raw,weather_zero_temp_artifacts_removed,weather_hours_imputed,weather_warmest_hour_of_day,weather_timezone_plausible
+NYC,May,"['202205-citibike-tripdata_1.csv', '202205-citibike-tripdata_2.csv', '202205-citibike-tripdata_3.csv']",2865425,0,2864639,100.0,1545,608321,744,744,28.2,3672,0,0,0,14,True
+NYC,June,"['202206-citibike-tripdata_1.csv', '202206-citibike-tripdata_2.csv', '202206-citibike-tripdata_3.csv', '202206-citibike-tripdata_4.csv']",3343914,0,3343273,100.0,1557,649384,720,720,46.4,3672,0,0,0,14,True
+NYC,July,"['202207-citibike-tripdata_1.csv', '202207-citibike-tripdata_2.csv', '202207-citibike-tripdata_3.csv', '202207-citibike-tripdata_4.csv']",3397932,0,3397058,100.0,1576,694110,744,744,14.0,3672,0,0,0,14,True
+NYC,August,"['202208-citibike-tripdata_1.csv', '202208-citibike-tripdata_2.csv', '202208-citibike-tripdata_3.csv', '202208-citibike-tripdata_4.csv']",3576020,0,3575360,100.0,1587,708086,744,744,35.9,3672,0,0,0,14,True
+NYC,September,"['202209-citibike-tripdata_1.csv', '202209-citibike-tripdata_2.csv', '202209-citibike-tripdata_3.csv', '202209-citibike-tripdata_4.csv']",3411866,0,3411031,100.0,1618,661077,720,720,37.4,3672,0,0,0,14,True
+Chicago,May,['202205-divvy-tripdata.csv'],634858,0,634858,86.34,1050,178159,744,744,5.6,3672,0,0,0,15,True
+Chicago,June,['202206-divvy-tripdata.csv'],769204,0,769204,87.92,1115,200101,720,720,8.2,3672,0,0,0,15,True
+Chicago,July,['202207-divvy-tripdata.csv'],823488,0,823488,86.4,1147,208640,744,744,6.9,3672,0,0,0,15,True
+Chicago,August,['202208-divvy-tripdata.csv'],785932,0,785932,85.74,1190,206409,744,744,7.8,3672,0,0,0,15,True
+Chicago,September,['202209-divvy-publictripdata.csv'],701339,0,701339,85.2,1130,192231,720,720,5.8,3672,0,0,0,15,True

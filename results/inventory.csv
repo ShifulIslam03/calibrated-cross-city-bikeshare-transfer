@@ -1,0 +1,11 @@
+city,month,n_files,size_MB,schema_ok,first_started_at,status
+NYC,May,3,560.6,True,2022-05-24 15:29:54.485,OK
+NYC,June,4,655.0,True,2022-06-10 00:06:59.429,OK
+NYC,July,4,651.2,True,2022-07-06 18:11:50.566,OK
+NYC,August,4,700.8,True,2022-08-23 22:01:53.857,OK
+NYC,September,4,668.3,True,2022-09-22 07:57:10.773,OK
+Chicago,May,1,117.5,True,2022-05-23 23:06:58,OK
+Chicago,June,1,143.6,True,2022-06-30 17:27:53,OK
+Chicago,July,1,152.9,True,2022-07-05 08:12:47,OK
+Chicago,August,1,145.6,True,2022-08-07 21:34:15,OK
+Chicago,September,1,141.4,True,2022-09-01 08:36:22,OK

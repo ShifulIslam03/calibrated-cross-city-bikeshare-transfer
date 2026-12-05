@@ -1,0 +1,11 @@
+Direction,Granularity,R2
+NYC -> Chicago,"Station, raw (no calibration)",-0.2333019725444271
+NYC -> Chicago,"Station, calibrated",0.06123397416774895
+NYC -> Chicago,"Station, calibrated + station-aware features",0.43990187983244855
+NYC -> Chicago,"Station + K-Means cluster (best k, mean over months)",0.042759597375500454
+NYC -> Chicago,"City-wide, cross-city (val-selected)",0.850099488945252
+Chicago -> NYC,"Station, raw (no calibration)",-0.019116875461768462
+Chicago -> NYC,"Station, calibrated",0.07625097762318682
+Chicago -> NYC,"Station, calibrated + station-aware features",0.5300105133007305
+Chicago -> NYC,"Station + K-Means cluster (best k, mean over months)",0.14249713205123185
+Chicago -> NYC,"City-wide, cross-city (val-selected)",0.8471931926293588

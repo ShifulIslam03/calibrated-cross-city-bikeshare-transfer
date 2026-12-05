@@ -1,0 +1,21 @@
+direction,cluster,mean,min,max
+Chicago -> NYC,dist-k12,0.045,0.042,0.051
+Chicago -> NYC,dist-k2,0.066,0.055,0.074
+Chicago -> NYC,dist-k3,0.055,0.048,0.06
+Chicago -> NYC,dist-k5,0.048,0.044,0.052
+Chicago -> NYC,dist-k8,0.048,0.045,0.049
+Chicago -> NYC,xy-k12,-0.351,-0.363,-0.339
+Chicago -> NYC,xy-k2,-0.062,-0.078,-0.026
+Chicago -> NYC,xy-k3,0.049,0.041,0.056
+Chicago -> NYC,xy-k5,-0.118,-0.134,-0.075
+Chicago -> NYC,xy-k8,-0.319,-0.329,-0.303
+NYC -> Chicago,dist-k12,-0.051,-0.074,-0.03
+NYC -> Chicago,dist-k2,-0.018,-0.027,-0.007
+NYC -> Chicago,dist-k3,-0.065,-0.084,-0.04
+NYC -> Chicago,dist-k5,-0.054,-0.07,-0.032
+NYC -> Chicago,dist-k8,-0.05,-0.07,-0.03
+NYC -> Chicago,xy-k12,-0.243,-0.264,-0.214
+NYC -> Chicago,xy-k2,-0.155,-0.159,-0.149
+NYC -> Chicago,xy-k3,-0.219,-0.251,-0.173
+NYC -> Chicago,xy-k5,-0.101,-0.108,-0.092
+NYC -> Chicago,xy-k8,-0.361,-0.404,-0.326

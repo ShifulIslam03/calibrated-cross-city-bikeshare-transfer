@@ -1,0 +1,5 @@
+direction,cal_h,same_month_mean_R2,causal_cross_month_mean_R2,all_off_diag_mean_R2,min_R2,worst_cell,sd_R2
+Chicago -> NYC,72,0.835,0.785,0.783,0.5,May->August,0.084
+Chicago -> NYC,168,0.83,0.794,0.778,0.6,June->May,0.095
+NYC -> Chicago,72,0.726,0.799,0.723,0.385,May->May,0.166
+NYC -> Chicago,168,0.779,0.81,0.77,0.53,May->May,0.119

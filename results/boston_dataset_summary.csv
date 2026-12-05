@@ -1,0 +1,2 @@
+City,Months,Hours,Trips (all),% trips with station id,Stations,Mean trips/h,Peak trips/h,Hours with 0 trips,Weather imputed (h)
+Boston,May-Sep 2022,3672,2256711,100.0,445,614.6,2744,4,0

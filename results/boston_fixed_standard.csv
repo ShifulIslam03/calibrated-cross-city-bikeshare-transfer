@@ -1,0 +1,5 @@
+direction,val_selected,fixed_standard,std_R2,std_WAPE,std_MAE
+NYC -> Boston,Cross-city RandomForest | Standard,Cross-city RandomForest | Standard,0.43851971466384,36.437663219327554,248.00067534331936
+Chicago -> Boston,Cross-city XGBoost | MinMax,Cross-city XGBoost | Standard,0.40133171616500485,40.058732820050146,272.6462652934463
+Boston -> NYC,Cross-city LightGBM | Standard,Cross-city LightGBM | Standard,0.8859001388550618,16.39287819212509,770.5265982051676
+Boston -> Chicago,Cross-city LightGBM | Robust,Cross-city LightGBM | Standard,0.8456705771841293,21.031351365481616,190.8916769721306

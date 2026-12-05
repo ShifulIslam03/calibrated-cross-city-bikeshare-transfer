@@ -1,0 +1,41 @@
+\begin{table}[t]
+\centering
+\caption{Target-aligner ablation (test windows).}
+\label{tab:aligner}
+\begin{tabular}{lllllll}
+\toprule
+direction & model & aligner & mean\_R2 & lo & hi & mean\_WAPE \\
+\midrule
+Chicago -> NYC & LightGBM & MeanRatio & 0.791 & 0.730 & 0.837 & 20.542 \\
+Chicago -> NYC & LightGBM & MinMax & 0.826 & 0.806 & 0.843 & 19.805 \\
+Chicago -> NYC & LightGBM & Robust & 0.744 & 0.685 & 0.793 & 27.011 \\
+Chicago -> NYC & LightGBM & Standard & 0.846 & 0.810 & 0.875 & 19.943 \\
+Chicago -> NYC & LightGBM & Uncalibrated & -1.038 & -1.085 & -0.979 & 79.474 \\
+Chicago -> NYC & RandomForest & MeanRatio & 0.790 & 0.735 & 0.834 & 20.659 \\
+Chicago -> NYC & RandomForest & MinMax & 0.829 & 0.810 & 0.848 & 19.757 \\
+Chicago -> NYC & RandomForest & Robust & 0.745 & 0.689 & 0.794 & 26.783 \\
+Chicago -> NYC & RandomForest & Standard & 0.849 & 0.817 & 0.878 & 19.690 \\
+Chicago -> NYC & RandomForest & Uncalibrated & -1.034 & -1.082 & -0.973 & 79.505 \\
+Chicago -> NYC & XGBoost & MeanRatio & 0.792 & 0.736 & 0.836 & 20.433 \\
+Chicago -> NYC & XGBoost & MinMax & 0.825 & 0.805 & 0.844 & 19.790 \\
+Chicago -> NYC & XGBoost & Robust & 0.746 & 0.689 & 0.794 & 26.915 \\
+Chicago -> NYC & XGBoost & Standard & 0.847 & 0.814 & 0.876 & 19.785 \\
+Chicago -> NYC & XGBoost & Uncalibrated & -1.039 & -1.086 & -0.979 & 79.519 \\
+NYC -> Chicago & LightGBM & MeanRatio & 0.843 & 0.807 & 0.877 & 20.678 \\
+NYC -> Chicago & LightGBM & MinMax & 0.850 & 0.823 & 0.878 & 20.580 \\
+NYC -> Chicago & LightGBM & Robust & 0.844 & 0.820 & 0.868 & 20.964 \\
+NYC -> Chicago & LightGBM & Standard & 0.844 & 0.807 & 0.879 & 20.612 \\
+NYC -> Chicago & LightGBM & Uncalibrated & -42.029 & -44.750 & -39.560 & 403.227 \\
+NYC -> Chicago & RandomForest & MeanRatio & 0.841 & 0.804 & 0.873 & 20.096 \\
+NYC -> Chicago & RandomForest & MinMax & 0.848 & 0.822 & 0.875 & 19.959 \\
+NYC -> Chicago & RandomForest & Robust & 0.846 & 0.819 & 0.869 & 20.439 \\
+NYC -> Chicago & RandomForest & Standard & 0.841 & 0.804 & 0.873 & 20.163 \\
+NYC -> Chicago & RandomForest & Uncalibrated & -43.303 & -46.455 & -40.363 & 405.626 \\
+NYC -> Chicago & XGBoost & MeanRatio & 0.840 & 0.803 & 0.874 & 20.710 \\
+NYC -> Chicago & XGBoost & MinMax & 0.847 & 0.820 & 0.875 & 20.636 \\
+NYC -> Chicago & XGBoost & Robust & 0.842 & 0.817 & 0.865 & 21.045 \\
+NYC -> Chicago & XGBoost & Standard & 0.841 & 0.803 & 0.876 & 20.623 \\
+NYC -> Chicago & XGBoost & Uncalibrated & -42.101 & -44.914 & -39.453 & 403.120 \\
+\bottomrule
+\end{tabular}
+\end{table}

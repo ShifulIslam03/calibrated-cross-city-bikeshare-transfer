@@ -1,0 +1,90 @@
+{
+  "notebook": "06_month_transfer",
+  "time_utc": "2026-12-04 21:12:15",
+  "python": "3.13.18",
+  "config": {
+    "project_dir": "/content/drive/MyDrive/ML_Project_MaySep",
+    "raw_dir": "/content/drive/MyDrive/ML_Project/Datasets",
+    "nyc_folder": "NYC",
+    "chicago_folder": "Chicago",
+    "weather_folder": "Weather",
+    "weather_files": {
+      "NYC": "weather_nyc_2022.csv",
+      "Chicago": "weather_chicago_2022.csv"
+    },
+    "year": 2022,
+    "months": [
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "citywide_target": "station_trips",
+    "zero_temp_months": [
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "extra_holidays": [
+      "2022-06-20"
+    ],
+    "feature_set": "base",
+    "models": [
+      "RandomForest",
+      "XGBoost",
+      "LightGBM"
+    ],
+    "aligners": [
+      "Standard",
+      "MinMax",
+      "Robust",
+      "MeanRatio"
+    ],
+    "seed": 42,
+    "rf_trees": 100,
+    "cal_h": 168,
+    "test_h": 168,
+    "min_train_h": 720,
+    "source_mode": "past",
+    "n_selection_windows": 4,
+    "n_boot": 1000,
+    "boot_block_h": 24,
+    "budgets": [
+      24,
+      48,
+      72,
+      96,
+      120,
+      168,
+      240,
+      336
+    ],
+    "budget_models": [
+      "LightGBM"
+    ],
+    "station_models": [
+      "LightGBM",
+      "XGBoost"
+    ],
+    "station_max_train_rows": 400000,
+    "station_rf_min_leaf": 20,
+    "kmeans_k": [
+      2,
+      3,
+      5,
+      8,
+      12
+    ],
+    "overwrite_processed": false
+  },
+  "numpy": "2.4.6",
+  "pandas": "2.2.3",
+  "sklearn": "1.6.1",
+  "xgboost": "3.4.1",
+  "lightgbm": "4.6.0",
+  "shap": "0.54.1",
+  "scipy": "1.16.3"
+}

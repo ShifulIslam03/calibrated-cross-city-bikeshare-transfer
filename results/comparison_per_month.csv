@@ -1,0 +1,57 @@
+direction,method,month,hours,R2,WAPE
+NYC -> Chicago,Cross-city (val-selected),June,72,0.9107510788250153,17.59951536202883
+NYC -> Chicago,Cross-city (val-selected),July,744,0.8475206077668611,20.431555655757187
+NYC -> Chicago,Cross-city (val-selected),August,744,0.863208096384529,20.267669721042797
+NYC -> Chicago,Cross-city (val-selected),September,624,0.8363346897945434,21.146305820454813
+NYC -> Chicago,In-city same-budget (val-selected),June,72,0.9632034093776335,9.846652666231517
+NYC -> Chicago,In-city same-budget (val-selected),July,744,0.789703593448721,23.302306393780647
+NYC -> Chicago,In-city same-budget (val-selected),August,744,0.761724163454278,23.842867212251168
+NYC -> Chicago,In-city same-budget (val-selected),September,624,0.7380367913705861,26.897659585783533
+NYC -> Chicago,In-city expanding (val-selected),June,72,0.9696263152878974,9.171708008617003
+NYC -> Chicago,In-city expanding (val-selected),July,744,0.8929202637198246,15.354823429976303
+NYC -> Chicago,In-city expanding (val-selected),August,744,0.9065180822291726,13.688470979588773
+NYC -> Chicago,In-city expanding (val-selected),September,624,0.881439712447552,16.709167959971275
+NYC -> Chicago,Naive hourly avg,June,72,0.9512312433268562,12.998309406914
+NYC -> Chicago,Naive hourly avg,July,744,0.7588309211988118,25.811117186281113
+NYC -> Chicago,Naive hourly avg,August,744,0.7833058308358612,24.720044347731154
+NYC -> Chicago,Naive hourly avg,September,624,0.7261391259742298,28.40517868267789
+NYC -> Chicago,Seasonal naive (168h),June,72,0.9788016601498126,7.316173340522745
+NYC -> Chicago,Seasonal naive (168h),July,744,0.7893842498806745,19.691421969282754
+NYC -> Chicago,Seasonal naive (168h),August,744,0.8381456347715851,16.638348704174984
+NYC -> Chicago,Seasonal naive (168h),September,624,0.7841132131185586,20.222303262372552
+NYC -> Chicago,Source profile rescaled,June,72,0.9069696606859922,17.808274034977558
+NYC -> Chicago,Source profile rescaled,July,744,0.8232074440784753,21.42385078335364
+NYC -> Chicago,Source profile rescaled,August,744,0.827839659588602,20.89942186087914
+NYC -> Chicago,Source profile rescaled,September,624,0.7756486456458438,24.563236772940282
+NYC -> Chicago,Ridge OHE cross-city,June,72,0.7085640977445614,32.79100058948039
+NYC -> Chicago,Ridge OHE cross-city,July,744,0.7394497980470575,28.595393977840356
+NYC -> Chicago,Ridge OHE cross-city,August,744,0.7679675699468111,26.72879172241131
+NYC -> Chicago,Ridge OHE cross-city,September,624,0.7749738371266071,27.117543220460092
+Chicago -> NYC,Cross-city (val-selected),June,72,0.9061760267004659,16.289788660519587
+Chicago -> NYC,Cross-city (val-selected),July,744,0.8208412135929708,21.422951048284204
+Chicago -> NYC,Cross-city (val-selected),August,744,0.8829279185473778,17.90311708730664
+Chicago -> NYC,Cross-city (val-selected),September,624,0.8387932230790583,20.161061021912275
+Chicago -> NYC,In-city same-budget (val-selected),June,72,0.7629224057704683,20.78499912074784
+Chicago -> NYC,In-city same-budget (val-selected),July,744,0.8195277075315643,19.21824443386012
+Chicago -> NYC,In-city same-budget (val-selected),August,744,0.8766358297465778,16.139785084578897
+Chicago -> NYC,In-city same-budget (val-selected),September,624,0.7485419981524679,24.980290227398175
+Chicago -> NYC,In-city expanding (val-selected),June,72,0.9610422307923512,10.038641375688583
+Chicago -> NYC,In-city expanding (val-selected),July,744,0.9174316145807401,12.978719982704087
+Chicago -> NYC,In-city expanding (val-selected),August,744,0.9601319142272565,8.418666547245682
+Chicago -> NYC,In-city expanding (val-selected),September,624,0.8660160275554906,17.022263002901113
+Chicago -> NYC,Naive hourly avg,June,72,0.8677009154807561,17.246820237394097
+Chicago -> NYC,Naive hourly avg,July,744,0.8395315497281562,18.750842640896916
+Chicago -> NYC,Naive hourly avg,August,744,0.8741708733886242,17.171657439490605
+Chicago -> NYC,Naive hourly avg,September,624,0.7370676328726519,25.91655804109892
+Chicago -> NYC,Seasonal naive (168h),June,72,0.7860647320682929,16.58995307863864
+Chicago -> NYC,Seasonal naive (168h),July,744,0.8568801934993363,15.311307607936042
+Chicago -> NYC,Seasonal naive (168h),August,744,0.9483394780133725,8.229772666248993
+Chicago -> NYC,Seasonal naive (168h),September,624,0.7188916078093204,21.509127954915602
+Chicago -> NYC,Source profile rescaled,June,72,0.8784694030342868,17.614727011241044
+Chicago -> NYC,Source profile rescaled,July,744,0.8385179641716379,18.02122664877353
+Chicago -> NYC,Source profile rescaled,August,744,0.8923219554736422,14.807760953406296
+Chicago -> NYC,Source profile rescaled,September,624,0.7678247643703615,23.078348703473345
+Chicago -> NYC,Ridge OHE cross-city,June,72,0.8150988958569082,22.604586256477045
+Chicago -> NYC,Ridge OHE cross-city,July,744,0.696348964948637,30.045765757664107
+Chicago -> NYC,Ridge OHE cross-city,August,744,0.7726393663039579,26.45940577436901
+Chicago -> NYC,Ridge OHE cross-city,September,624,0.7422224780314882,26.627406175658315

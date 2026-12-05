@@ -1,0 +1,25 @@
+\begin{table}[t]
+\centering
+\caption{R$^2$ of the test hours by calendar month.}
+\label{tab:month}
+\begin{tabular}{llllll}
+\toprule
+direction & method & August & July & June & September \\
+\midrule
+Chicago -> NYC & Cross-city (val-selected) & 0.883 & 0.821 & 0.906 & 0.839 \\
+Chicago -> NYC & In-city expanding (val-selected) & 0.960 & 0.917 & 0.961 & 0.866 \\
+Chicago -> NYC & In-city same-budget (val-selected) & 0.877 & 0.820 & 0.763 & 0.749 \\
+Chicago -> NYC & Naive hourly avg & 0.874 & 0.840 & 0.868 & 0.737 \\
+Chicago -> NYC & Ridge OHE cross-city & 0.773 & 0.696 & 0.815 & 0.742 \\
+Chicago -> NYC & Seasonal naive (168h) & 0.948 & 0.857 & 0.786 & 0.719 \\
+Chicago -> NYC & Source profile rescaled & 0.892 & 0.839 & 0.878 & 0.768 \\
+NYC -> Chicago & Cross-city (val-selected) & 0.863 & 0.848 & 0.911 & 0.836 \\
+NYC -> Chicago & In-city expanding (val-selected) & 0.907 & 0.893 & 0.970 & 0.881 \\
+NYC -> Chicago & In-city same-budget (val-selected) & 0.762 & 0.790 & 0.963 & 0.738 \\
+NYC -> Chicago & Naive hourly avg & 0.783 & 0.759 & 0.951 & 0.726 \\
+NYC -> Chicago & Ridge OHE cross-city & 0.768 & 0.739 & 0.709 & 0.775 \\
+NYC -> Chicago & Seasonal naive (168h) & 0.838 & 0.789 & 0.979 & 0.784 \\
+NYC -> Chicago & Source profile rescaled & 0.828 & 0.823 & 0.907 & 0.776 \\
+\bottomrule
+\end{tabular}
+\end{table}

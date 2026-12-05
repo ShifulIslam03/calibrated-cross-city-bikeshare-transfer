@@ -1,0 +1,17 @@
+direction,variant,alignment,R2,WAPE,RMSE
+Chicago -> NYC,dense / base,Standard,0.11,101.454,5.003
+Chicago -> NYC,dense / base,none (raw),-0.11,89.828,5.586
+Chicago -> NYC,dense / station-aware,Standard,0.534,70.64,3.618
+Chicago -> NYC,dense / station-aware,none (raw),0.126,79.906,4.957
+Chicago -> NYC,sparse / base,Standard,0.076,73.529,5.809
+Chicago -> NYC,sparse / base,none (raw),-0.019,67.796,6.102
+Chicago -> NYC,sparse / station-aware,Standard,0.53,46.927,4.138
+Chicago -> NYC,sparse / station-aware,none (raw),0.408,50.065,4.651
+NYC -> Chicago,dense / base,Standard,0.049,140.1,2.445
+NYC -> Chicago,dense / base,none (raw),-0.791,275.471,3.342
+NYC -> Chicago,dense / station-aware,Standard,0.391,84.142,1.952
+NYC -> Chicago,dense / station-aware,none (raw),-2.297,225.623,4.502
+NYC -> Chicago,sparse / base,Standard,0.061,69.845,3.728
+NYC -> Chicago,sparse / base,none (raw),-0.233,97.152,4.26
+NYC -> Chicago,sparse / station-aware,Standard,0.44,52.295,2.872
+NYC -> Chicago,sparse / station-aware,none (raw),-0.028,79.112,3.87

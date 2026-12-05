@@ -1,0 +1,21 @@
+\begin{table}[t]
+\centering
+\caption{R$^2$ by spatial granularity (mean over months/windows).}
+\label{tab:granularity}
+\begin{tabular}{lll}
+\toprule
+Direction & Granularity & R2 \\
+\midrule
+NYC -> Chicago & Station, raw (no calibration) & -0.233 \\
+NYC -> Chicago & Station, calibrated & 0.061 \\
+NYC -> Chicago & Station, calibrated + station-aware features & 0.440 \\
+NYC -> Chicago & Station + K-Means cluster (best k, mean over months) & 0.043 \\
+NYC -> Chicago & City-wide, cross-city (val-selected) & 0.850 \\
+Chicago -> NYC & Station, raw (no calibration) & -0.019 \\
+Chicago -> NYC & Station, calibrated & 0.076 \\
+Chicago -> NYC & Station, calibrated + station-aware features & 0.530 \\
+Chicago -> NYC & Station + K-Means cluster (best k, mean over months) & 0.142 \\
+Chicago -> NYC & City-wide, cross-city (val-selected) & 0.847 \\
+\bottomrule
+\end{tabular}
+\end{table}

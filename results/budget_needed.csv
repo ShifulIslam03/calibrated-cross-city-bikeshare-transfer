@@ -1,0 +1,5 @@
+direction,selection_type,method,plateau_R2,hours_95pct_plateau,hours_95pct_gain_over_naive24
+NYC -> Chicago,val-selected,Cross-city LightGBM | MinMax,0.8495,72,120
+NYC -> Chicago,fixed-Standard,Cross-city LightGBM | Standard,0.8399,96,168
+Chicago -> NYC,val-selected,Cross-city XGBoost | Standard,0.8428,24,48
+Chicago -> NYC,fixed-Standard,Cross-city XGBoost | Standard,0.8428,24,48

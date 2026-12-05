@@ -1,0 +1,25 @@
+\begin{table}[t]
+\centering
+\caption{Held-out comparison on rolling test windows (pooled hours, block bootstrap).}
+\label{tab:main}
+\begin{tabular}{lllllll}
+\toprule
+Direction & Method & Model | scaler & R2 [95% CI] & WAPE % [95% CI] & MAE & dR2 vs cross-city [95% CI] \\
+\midrule
+NYC -> Chicago & Cross-city (val-selected) & Cross-city LightGBM | MinMax & 0.853 [0.822, 0.880] & 20.5 [18.6, 22.6] & 185.800 & -- \\
+NYC -> Chicago & In-city same-budget (val-selected) & In-city RandomForest (cal-only) & 0.775 [0.726, 0.817] & 24.0 [21.3, 26.9] & 217.500 & -0.078 [-0.115, -0.043] \\
+NYC -> Chicago & In-city expanding (val-selected) & In-city LightGBM (expanding) & 0.898 [0.867, 0.924] & 14.9 [13.2, 16.9] & 135.500 & 0.045 [0.035, 0.057] \\
+NYC -> Chicago & Naive hourly avg & Naive hourly avg & 0.767 [0.720, 0.815] & 25.7 [22.9, 28.2] & 233.000 & -0.086 [-0.115, -0.055] \\
+NYC -> Chicago & Seasonal naive (168h) & Seasonal naive (168h) & 0.813 [0.750, 0.869] & 18.4 [15.4, 21.4] & 166.600 & -0.041 [-0.094, 0.009] \\
+NYC -> Chicago & Source profile rescaled & Source profile rescaled & 0.817 [0.773, 0.856] & 22.0 [19.6, 24.3] & 199.200 & -0.036 [-0.058, -0.014] \\
+NYC -> Chicago & Ridge OHE cross-city & Ridge OHE cross-city & 0.758 [0.725, 0.789] & 27.7 [25.6, 29.7] & 251.600 & -0.095 [-0.117, -0.073] \\
+Chicago -> NYC & Cross-city (val-selected) & Cross-city XGBoost | Standard & 0.851 [0.823, 0.874] & 19.7 [18.1, 21.5] & 924.000 & -- \\
+Chicago -> NYC & In-city same-budget (val-selected) & In-city RandomForest (cal-only) & 0.814 [0.781, 0.842] & 19.8 [18.0, 21.9] & 932.900 & -0.037 [-0.065, -0.008] \\
+Chicago -> NYC & In-city expanding (val-selected) & In-city LightGBM (expanding) & 0.917 [0.893, 0.935] & 12.4 [11.1, 14.0] & 584.900 & 0.066 [0.049, 0.086] \\
+Chicago -> NYC & Naive hourly avg & Naive hourly avg & 0.819 [0.780, 0.849] & 20.2 [18.3, 22.4] & 949.300 & -0.032 [-0.062, -0.006] \\
+Chicago -> NYC & Seasonal naive (168h) & Seasonal naive (168h) & 0.841 [0.781, 0.895] & 14.7 [12.1, 17.4] & 689.100 & -0.010 [-0.059, 0.039] \\
+Chicago -> NYC & Source profile rescaled & Source profile rescaled & 0.836 [0.798, 0.866] & 18.3 [16.7, 20.4] & 861.800 & -0.016 [-0.040, 0.003] \\
+Chicago -> NYC & Ridge OHE cross-city & Ridge OHE cross-city & 0.742 [0.709, 0.770] & 27.6 [25.9, 29.6] & 1295.400 & -0.109 [-0.127, -0.093] \\
+\bottomrule
+\end{tabular}
+\end{table}

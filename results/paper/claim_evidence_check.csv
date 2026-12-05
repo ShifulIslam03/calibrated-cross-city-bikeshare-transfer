@@ -1,0 +1,15 @@
+direction,claim: cross-city transfer ...,dR2 [95% CI],P(cross-city better),verdict
+NYC -> Chicago,beats the naive hourly average,"+0.086 [+0.055, +0.115]",1.0,"SUPPORTED (cross-city better, CI excludes 0)"
+NYC -> Chicago,beats seasonal naive (168h),"+0.041 [-0.009, +0.094]",0.94,INCONCLUSIVE (CI includes 0)
+NYC -> Chicago,beats the rescaled source profile (no-ML baseline),"+0.036 [+0.014, +0.058]",1.0,"SUPPORTED (cross-city better, CI excludes 0)"
+NYC -> Chicago,beats linear one-hot Ridge,"+0.095 [+0.073, +0.117]",1.0,"SUPPORTED (cross-city better, CI excludes 0)"
+NYC -> Chicago,beats in-city models trained on the same few hours,"+0.078 [+0.043, +0.115]",1.0,"SUPPORTED (cross-city better, CI excludes 0)"
+NYC -> Chicago,matches/exceeds the in-city expanding reference,"-0.045 [-0.057, -0.035]",0.0,"CONTRADICTED (other method better, CI excludes 0)"
+NYC -> Chicago,retains X% of in-city expanding R2 (pooled point estimates),95.0%,,descriptive ratio (report CI of both R2 values)
+Chicago -> NYC,beats the naive hourly average,"+0.032 [+0.006, +0.062]",0.99,"SUPPORTED (cross-city better, CI excludes 0)"
+Chicago -> NYC,beats seasonal naive (168h),"+0.010 [-0.039, +0.059]",0.58,INCONCLUSIVE (CI includes 0)
+Chicago -> NYC,beats the rescaled source profile (no-ML baseline),"+0.016 [-0.003, +0.040]",0.94,INCONCLUSIVE (CI includes 0)
+Chicago -> NYC,beats linear one-hot Ridge,"+0.109 [+0.093, +0.127]",1.0,"SUPPORTED (cross-city better, CI excludes 0)"
+Chicago -> NYC,beats in-city models trained on the same few hours,"+0.037 [+0.008, +0.065]",1.0,"SUPPORTED (cross-city better, CI excludes 0)"
+Chicago -> NYC,matches/exceeds the in-city expanding reference,"-0.066 [-0.086, -0.049]",0.0,"CONTRADICTED (other method better, CI excludes 0)"
+Chicago -> NYC,retains X% of in-city expanding R2 (pooled point estimates),92.8%,,descriptive ratio (report CI of both R2 values)
