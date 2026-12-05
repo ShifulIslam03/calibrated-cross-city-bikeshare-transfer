@@ -25,3 +25,6 @@ Do **not** alter these settings after inspecting test-window results.
 - **Metrics:** Pooled `R²`, `WAPE (%)`, `MAE`, and `RMSE`.
 - **Confidence intervals:** Paired 24-hour moving-block bootstrap (`n_boot=1000`, `block=24h`, `seed=42`) on pooled test-window predictions.
 - **Calibration budget plateau:** Evaluated using the **validation-selected** model from Notebook 03 (never re-selected on test windows), reporting both 95% of plateau R² and 95% of gain over Naive hourly average, plus the crossover budget where in-city calibration-only overtakes cross-city.
+
+## 5. Post-Hoc Extension Note
+- **Boston (Bluebikes) and Notebook 12:** Added as a post-hoc third-city extension after the NYC-Chicago protocol above was fixed, using the same window settings (4 selection + 13 held-out test), models, and aligners.
